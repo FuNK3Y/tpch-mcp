@@ -2,7 +2,7 @@
 # a PR whenever the image behind the tag is rebuilt (Python patch releases, Debian updates, a future
 # Debian release), and CI tests it before it is merged. Playwright downloads the Chromium build that
 # matches its pinned pip version, so the base image and the playwright package move independently.
-FROM python:3.15-slim@sha256:08a4c22c92b79ec821a7ad49768480039ee5b7accac3955228e75366e30abc8e
+FROM python:3.15-slim@sha256:b70a7fb3e60ceaf202ec9643be7d05cfddd334840ec58c54cda64242d743e41d
 
 ENV PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1 PIP_NO_CACHE_DIR=1 \
     PLAYWRIGHT_BROWSERS_PATH=/ms-playwright
